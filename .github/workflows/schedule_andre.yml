@@ -110,13 +110,24 @@ jobs:
           "compilerEnv": "UCRT64",
           "shellEnv": "msys2 {0}",
           "provider": "altarchive",
-          "provider_altarchive_url": "https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-n9.0-latest-win64-gpl-shared-9.0.zip",
-          "ExtraJobTitleInfo": "ffmpeg-n9.0 the Latest",
+          "provider_altarchive_url": "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/latest/ffmpeg-n9.1-latest-win64-gpl-shared-9.1.zip",
+          "ExtraJobTitleInfo": "ffmpeg-n9.1 the Latest",
+          "GithubActionsIgnoreFail": "false"
+          },
+
+          {
+          "matid": "06",
+          "os": "windows-2025-vs2026",
+          "compilerEnv": "UCRT64",
+          "shellEnv": "msys2 {0}",
+          "provider": "altarchive",
+          "provider_altarchive_url": "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-11-27-12-42/ffmpeg-n9.0.2-982-g836df4e858-win64-gpl-shared-9.0.zip",
+          "ExtraJobTitleInfo": "ffmpeg-n9.0 the Last",
           "GithubActionsIgnoreFail": "false"
           },
  
           {
-          "matid": "06",
+          "matid": "07",
           "os": "windows-2025-vs2026",
           "compilerEnv": "UCRT64",
           "shellEnv": "msys2 {0}",
@@ -127,7 +138,7 @@ jobs:
           },
  
           {
-          "matid": "07",
+          "matid": "08",
           "os": "windows-2025-vs2026",
           "compilerEnv": "UCRT64",
           "shellEnv": "msys2 {0}",
@@ -138,7 +149,7 @@ jobs:
           },
  
           {
-          "matid": "08",
+          "matid": "09",
           "os": "windows-2025-vs2026",
           "compilerEnv": "UCRT64",
           "shellEnv": "msys2 {0}",
@@ -149,7 +160,7 @@ jobs:
           },
  
           {
-          "matid": "09",
+          "matid": "10",
           "os": "windows-2025-vs2026",
           "compilerEnv": "UCRT64",
           "shellEnv": "msys2 {0}",
@@ -160,7 +171,7 @@ jobs:
           },
  
           {
-          "matid": "10",
+          "matid": "11",
           "os": "macos-latest",
           "compilerEnv": "MacOS",
           "brewMethod": "make",
@@ -170,7 +181,7 @@ jobs:
           },
  
           {
-          "matid": "11",
+          "matid": "12",
           "os": "macos-latest",
           "compilerEnv": "MacOS",
           "brewMethod": "make",
@@ -180,7 +191,7 @@ jobs:
           },
  
           {
-          "matid": "12",
+          "matid": "13",
           "os": "macos-latest",
           "compilerEnv": "MacOS",
           "brewMethod": "make",
@@ -190,7 +201,7 @@ jobs:
           },
  
           {
-          "matid": "13",
+          "matid": "14",
           "os": "macos-latest",
           "compilerEnv": "MacOS",
           "brewMethod": "link",
@@ -200,7 +211,7 @@ jobs:
           },
  
           {
-          "matid": "14",
+          "matid": "15",
           "os": "macos-latest",
           "compilerEnv": "MacOS",
           "brewMethod": "link",
