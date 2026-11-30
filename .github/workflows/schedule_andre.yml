@@ -110,7 +110,7 @@ jobs:
           "compilerEnv": "UCRT64",
           "shellEnv": "msys2 {0}",
           "provider": "altarchive",
-          "provider_altarchive_url": "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/latest/ffmpeg-n9.1-latest-win64-gpl-shared-9.1.zip",
+          "provider_altarchive_url": "https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-n9.1-latest-win64-gpl-shared-9.1.zip",
           "ExtraJobTitleInfo": "ffmpeg-n9.1 the Latest",
           "GithubActionsIgnoreFail": "false"
           },
@@ -121,7 +121,7 @@ jobs:
           "compilerEnv": "UCRT64",
           "shellEnv": "msys2 {0}",
           "provider": "altarchive",
-          "provider_altarchive_url": "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-11-27-12-42/ffmpeg-n9.0.2-982-g836df4e858-win64-gpl-shared-9.0.zip",
+          "provider_altarchive_url": "https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-11-27-12-42/ffmpeg-n9.0.2-982-g836df4e858-win64-gpl-shared-9.0.zip",
           "ExtraJobTitleInfo": "ffmpeg-n9.0 the Last",
           "GithubActionsIgnoreFail": "false"
           },
